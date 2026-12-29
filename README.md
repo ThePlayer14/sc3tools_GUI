@@ -1,6 +1,6 @@
 # sc3tools GUI
 
-A Rust (`eframe`/`egui`) graphical frontend for [`sc3tools_mod2`](../sc3tools_mod2),
+A Rust (`eframe`/`egui`) graphical frontend for [`sc3tools_mod2`]([../sc3tools_mod2](https://github.com/ThePlayer14/sc3tools_GUI/tree/main/sc3tools_mod2),
 with **Extract / Export** and **Batch Import** tabs. It links the `sc3tools` library
 directly instead of spawning the CLI.
 
