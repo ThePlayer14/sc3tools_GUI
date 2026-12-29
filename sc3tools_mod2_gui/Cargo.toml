@@ -1,0 +1,11 @@
+[package]
+name = "sc3tools-gui"
+version = "0.1.0"
+edition = "2021"
+description = "GUI frontend for sc3tools_mod2 with Batch Import"
+
+[dependencies]
+sc3tools = { path = "../sc3tools_mod2" }
+eframe = { version = "0.38.1", default-features = false, features = ["default_fonts", "wgpu", "x11", "wayland", "clipboard"] }
+rfd = "0.18"
+hex = "0.4"
