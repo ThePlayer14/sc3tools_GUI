@@ -7,7 +7,7 @@ directly instead of spawning the CLI.
 ## Requirements
 
 - Rust toolchain (1.95+ for `eframe` 0.38) and system Vulkan/X11/Wayland support on Linux (`wgpu` renderer)
-- The uncommitted library refactor in `../sc3tools_mod2/src/lib.rs` (`pub mod`, `load_gamedefs`, `save_lines`, `new_script_path`)
+- The library refactor in `/sc3tools_mod2/src/lib.rs` (`pub mod`, `load_gamedefs`, `save_lines`, `new_script_path`)
 
 ## Run
 
@@ -59,3 +59,6 @@ instead of tofu blocks. To force a specific font, set `SC3TOOLS_GUI_FONT=/path/t
   worker loop, cancellation, and a headless round-trip test (`cargo test`).
 - `src/main.rs` — `eframe` app with tab bar, shared `Worker<E>` plumbing, `rfd` folder pickers,
   game alias loading, progress bars, shared log, and the deferred preview viewport.
+
+## Disclaimer
+The library refactor and the GUI project was written with a coding assistant, but everything was tested and works well.
